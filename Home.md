@@ -1,4 +1,4 @@
-### 중고물품(~~쓰레기~~) 판매를 도와드리는 SDG 팀입니다
+### 중고 거래 경매 사이트 **팔다** 팀입니다
 ![](http://image.nmv.naver.net/blogucc28/2014/09/19/480/1852bfc97c09b6972bf26038e219cc361d5e_ugcvideo_270P_01_16x9_logo.jpg?type=w2)
 
 ## 무엇이 궁금하신가요?
