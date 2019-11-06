@@ -1,5 +1,6 @@
 ### Welcome to 팔다's Wiki
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZzhY4lYNO910-yegUWpe5L18w6nd281QKWK6Qwkf1NmRpphuC&s)
+
+![Imgur](https://i.imgur.com/NMQd1FZm.jpg)
 
 ## 무엇이 궁금하신가요?
 
