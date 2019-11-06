@@ -1,5 +1,5 @@
-### 중고 거래 경매 사이트 **팔다** 팀입니다
-![](http://image.nmv.naver.net/blogucc28/2014/09/19/480/1852bfc97c09b6972bf26038e219cc361d5e_ugcvideo_270P_01_16x9_logo.jpg?type=w2)
+### Welcome to 팔다's Wiki
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZzhY4lYNO910-yegUWpe5L18w6nd281QKWK6Qwkf1NmRpphuC&s)
 
 ## 무엇이 궁금하신가요?
 
