@@ -3,7 +3,7 @@
 ## 목차
 
 - [1차 2019-11-06](#1차-2019-11-06) 
-- [1차 기획서 2019-11-07](https://docs.google.com/presentation/d/1P7uNwRunb13Vn9taz_3jTRipTI5sFOcBi5OlWnWL1_w/edit#slide=id.p)
+- [화면기획서](https://docs.google.com/presentation/d/1P7uNwRunb13Vn9taz_3jTRipTI5sFOcBi5OlWnWL1_w/edit#slide=id.p)
 ## 1차 2019-11-06
 
 - **메인**
