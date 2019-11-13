@@ -4,7 +4,7 @@
    - [스크럼](https://github.com/connect-foundation/2019-11/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 개발 프로세스
    - [PR규칙](https://github.com/connect-foundation/2019-11/wiki/%EA%B8%B0%EB%8A%A5%EA%B0%9C%EB%B0%9C-%EC%88%9C%EC%84%9C)
-   - [프론트규칙]()
+   - [프론트개발규칙]()
 - 기획
    - [아이디어](https://github.com/connect-foundation/2019-11/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98)
    - [기능 리스트](https://github.com/connect-foundation/2019-11/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D)
