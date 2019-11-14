@@ -1,7 +1,22 @@
-- 무엇인가
-- 어떻게 쓰는가
-- 무엇을 위해 쓰는가
-- 무엇을 할 수 있는가
+### 설치
+- 모듈 설치
+```
+npm install -g @storybook/cli
+```
+
+- storybook 환경설정
+   - 프로젝트 내부에서 실행
+   ```
+      getstorybook
+   ```
+
+### 실행
+```
+npm run storybook
+```
+
+### 사용법
+
 
 참고
 - https://storybook.js.org/docs/basics/introduction/
