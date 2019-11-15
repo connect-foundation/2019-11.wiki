@@ -14,6 +14,9 @@
 - 기술 공유
    - Week 2
        - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
+- 팀 회고
+   - [Week2](https://github.com/connect-foundation/2019-11/wiki/회고2주차)
+       
 - 토론
    - [생각정리](https://github.com/connect-foundation/2019-11/wiki/%EC%83%9D%EA%B0%81%EC%A0%95%EB%A6%AC)
    - [토의](https://github.com/connect-foundation/2019-11/wiki/%ED%86%A0%EC%9D%98)
