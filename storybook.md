@@ -17,6 +17,12 @@ npm run storybook
 
 ### 사용법
 
+### 적용결과
+  * 소스코드
+    ![carbon](https://user-images.githubusercontent.com/38457114/68918176-824dd980-07b0-11ea-97b0-55a5f6cca314.png)
+
+  * 화면
+    ![image](https://user-images.githubusercontent.com/38457114/68918259-c3de8480-07b0-11ea-84bc-a26e3dee1a25.png)
 
 참고
 - https://storybook.js.org/docs/basics/introduction/
