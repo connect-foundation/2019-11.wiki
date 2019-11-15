@@ -11,8 +11,9 @@
    - [화면 기획서](https://github.com/connect-foundation/2019-11/wiki/UI-%EB%94%94%EC%9E%90%EC%9D%B8---%ED%99%94%EB%A9%B4-%EA%B8%B0%ED%9A%8D)
 - 스프린트
    - [1주 스프린트 기획](https://github.com/connect-foundation/2019-11/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98)
-- [공부한 기능](https://github.com/connect-foundation/2019-11/wiki/%EA%B3%B5%EB%B6%80%ED%95%9C-%EA%B8%B0%EB%8A%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-   - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
+- [기술 공유](https://github.com/connect-foundation/2019-11/wiki/%EA%B3%B5%EB%B6%80%ED%95%9C-%EA%B8%B0%EB%8A%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+   - Week 2
+       - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
 - 토론
    - [생각정리](https://github.com/connect-foundation/2019-11/wiki/%EC%83%9D%EA%B0%81%EC%A0%95%EB%A6%AC)
    - [토의](https://github.com/connect-foundation/2019-11/wiki/%ED%86%A0%EC%9D%98)
