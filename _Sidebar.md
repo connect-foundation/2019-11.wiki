@@ -20,7 +20,7 @@
    - Week 2
        - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
    - Week 3
-       - [우리서버의typeorm](https://github.com/connect-foundation/2019-11/wiki/typeorm)
+       - [우리서버의typeorm](https://github.com/connect-foundation/2019-11/wiki/typeorm_server)
 - 토론
    - [생각정리](https://github.com/connect-foundation/2019-11/wiki/%EC%83%9D%EA%B0%81%EC%A0%95%EB%A6%AC)
    - [토의](https://github.com/connect-foundation/2019-11/wiki/%ED%86%A0%EC%9D%98)
