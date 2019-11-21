@@ -2,6 +2,26 @@
 - docker의 mysql로 올림
 - https://github.com/connect-foundation/2019-11 에서 server코드를 확인
 
+### 설명
+- typeorm 종류
+   - find - 그냥 select
+   - findOne - 결과 한개만
+   - findAndCount - [결과, 갯수]형식으로 출력한다. page시 사용
+
+- 옵션
+   - json형식으로 들어가게 된다.
+   - relations - 연관된 테이블을 join해서 보여준다.
+   - join - relations와 같다.
+   - where - 조건을 추가
+      - MoreThanOrEqual(>=)
+   - order
+      - 정렬 기준
+   - skip, take
+      - 페이징(skip은 시작위치, take는 가져오는 갯수)
+      - ex) skip(0) take(10)은 1부터 10까지 가져온다.
+   - cache
+      - 캐쉬여부
+
 ### 폴더구조
 - models
     - 데이터베이스 테이블을 정의하는곳
