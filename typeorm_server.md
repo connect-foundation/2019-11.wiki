@@ -8,7 +8,7 @@
    - findOne - 결과 한개만
    - findAndCount - [결과, 갯수]형식으로 출력한다. page시 사용
 
-- 옵션
+- find 옵션
    - json형식으로 들어가게 된다.
    - relations - 연관된 테이블을 join해서 보여준다.
    - join - relations와 같다.
@@ -21,7 +21,11 @@
       - ex) skip(0) take(10)은 1부터 10까지 가져온다.
    - cache
       - 캐쉬여부
-
+- raw query 
+   - join이 많을때 이걸로 사용
+   ```
+      await this.em.query("select * from ~~~");
+   ```
 ### 폴더구조
 - models
     - 데이터베이스 테이블을 정의하는곳
