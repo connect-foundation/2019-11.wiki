@@ -7,7 +7,57 @@
 - findOne - 결과 한개만
 - findAndCount - [결과, 갯수]형식으로 출력한다.
 ## 모델 정의하는법
-- @column으로 하나의 요소 생성
+```javascript
+import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from "typeorm";
+
+@Entity()
+export class 모델명 {
+  @PrimaryGeneratedColumn({ 옵션 })
+  컬럼이름: 타입;
+  @column({ 옵션 })
+  컬럼이름: 타입;
+  ...
+}
+```
+- 컬럼 선언
+   - @PrimaryGeneratedColumn()
+      - PrimaryKey로 선정하고 Auto Increment도 같이 적용한다.
+   - @column()
+      - 하나의 컬럼을 만든다
+- 컬럼타입(mysql기준)
+   - string - 기본 varchar(255)로 선언된다.
+      - 옵션으로 {type:text}를 선언하게되면 text로 생성된다.
+   - number - 기본 int(11)로 선언된다.
+   - boolean - 기본 tiny(4)로 선언된다.
+- 컬럼 옵션
+   - type
+   - nullable
+   - default
+- 관계 설정
+   - 관계를 설정할때 이름을 설정할때 헷갈리지않게 신중히 작성해야 find가 잘 작동된다.
+   - @OneToMany(관계설정)
+      - 1대다 의 관계
+      - 외래키가 만들어지지않지만 상대와 연결여부를 알 수있다고 한다.
+   - @ManyToOne(관계설정)
+      - 다대1 의 관계
+      - 선언이 된 모델이 외래키를 가지게된다.
+   ```javascript
+   //유저가 여러개의 상품을 가진다고 할때
+   //users
+   @OneToMany(
+     type => Products,
+     product => product.seller//이부분에 주목해야함. product를 기준으로 user를 어떻게 선언됐는지 정하는부분으로 find에서 relations에서 모델명을 이 이름으로 사용해야한다.
+   )
+   products: Products[];//실제 데이터베이스에서는 products_id라고 만들어진다.(products가 id를 pk로 가질경우)
+
+   //products
+   @ManyToOne(
+     type => Users,
+     user => user.products//user기준으로 products를 products라고 선언하고 있다는 표현
+   )
+   seller: Users;//users가 seller라고 표현
+   ```
+
 ## find 사용법
 - find 구조
 - find(모델명,{find옵션});
@@ -22,6 +72,8 @@ this.em.find(Auction_logs,{find옵션});
    - relations - 연관된 테이블을 join해서 보여준다.
    ```javascript
    find(models,{relations:["연결된모델명","또다른모델명",...]})
+   // 위에서 선언한 users, products를 이용한 예시
+   findAndCount(Products, {relations: ["seller"]}//users가 아닌 seller로 해야 연결이된다.
    ```
    - join - relations와 같다.
    ```javascript
@@ -64,6 +116,28 @@ this.em.find(Auction_logs,{find옵션});
 ```
    await this.em.query("select * from ~~~");
 ```
+
+## 라우팅
+- controllers폴더를 참고
+```javascript
+@JsonController("/log")// /log로 들어온다.
+export class LogController {
+  constructor(private readonly logService: LogService) {}//service를 사용하도록 초기화하는부분
+
+  @Get()//메소드 지정
+  public find() {//해당 메소드가 처리하는 함수
+    return this.logService.find()//서비스 연결
+  }
+
+  @Get("/:id")//파라메터 지정
+  public findOne(@Param("id") id: string) {//Get의 파라메터를 꺼내는 방식
+    return this.logService.findOne(parseInt(id))
+  }
+}
+```
+- 메소드
+   - @Get(), @Post(), @Put(), @Delete()과 같이 사용가능
+
 ### 폴더구조
 - models
     - 데이터베이스 테이블을 정의하는곳
