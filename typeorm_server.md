@@ -1,32 +1,69 @@
 ## typeorm
-- docker의 mysql로 올림
 - https://github.com/connect-foundation/2019-11 에서 server코드를 확인
 
 ### 설명
-- typeorm 종류
-   - find - 그냥 select
-   - findOne - 결과 한개만
-   - findAndCount - [결과, 갯수]형식으로 출력한다. page시 사용
-- 모델 정의하는법
-   - @column으로 하나의 요소 생성
-- find 옵션
-   - json형식으로 들어가게 된다.
+## typeorm의 탐색
+- find - select와 같음
+- findOne - 결과 한개만
+- findAndCount - [결과, 갯수]형식으로 출력한다.
+## 모델 정의하는법
+- @column으로 하나의 요소 생성
+## find 사용법
+- find 구조
+- find(모델명,{find옵션});
+```javascript
+import { Auction_logs } from "../models/Auction_logs"
+
+...
+
+this.em.find(Auction_logs,{find옵션});
+```
+- find 옵션들
    - relations - 연관된 테이블을 join해서 보여준다.
+   ```javascript
+   find(models,{relations:["연결된모델명","또다른모델명",...]})
+   ```
    - join - relations와 같다.
-   - where - 조건을 추가
-      - MoreThanOrEqual(>=)
+   ```javascript
+   find(models,{
+        join: {
+        alias: "user",
+        leftJoinAndSelect: {
+            profile: "user.profile",
+            photo: "user.photos",
+            video: "user.videos"
+        }
+    })
+   ```
+   - where 
+      - mysql의 where과 같은 기능으로, 조건에 맞는 데이터를 찾는다.
+      - MoreThanOrEqual
+         - >=를 표현하는 함수이다.
+   ```javascript
+   find(models,{where:{컬럼이름:원하는값}}
+   find(models,{where:{컬럼이름:MoreThanOrEqual(원하는값)}}
+   ```
    - order
-      - 정렬 기준
+   ```javascript
+   find(models,{order:{컬럼이름:"정렬기준"}
+   find(models,{order:{컬럼이름:"DESC"}
+   ```
    - skip, take
       - 페이징(skip은 시작위치, take는 가져오는 갯수)
       - ex) skip(0) take(10)은 1부터 10까지 가져온다.
+   ```javascript
+   find(models,{skip:1,take:2}
+   ```
    - cache
       - 캐쉬여부
-- raw query 
-   - join이 많을때 이걸로 사용
+   ```javascript
+   find(models,{cache:true}
    ```
-      await this.em.query("select * from ~~~");
-   ```
+## raw query 
+- 단순히 mysql로 된 쿼리를 날릴때 사용
+```
+   await this.em.query("select * from ~~~");
+```
 ### 폴더구조
 - models
     - 데이터베이스 테이블을 정의하는곳
