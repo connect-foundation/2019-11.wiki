@@ -7,7 +7,8 @@
    - find - 그냥 select
    - findOne - 결과 한개만
    - findAndCount - [결과, 갯수]형식으로 출력한다. page시 사용
-
+- 모델 정의하는법
+   - @column으로 하나의 요소 생성
 - find 옵션
    - json형식으로 들어가게 된다.
    - relations - 연관된 테이블을 join해서 보여준다.
