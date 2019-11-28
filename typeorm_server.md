@@ -137,7 +137,17 @@ export class LogController {
 ```
 - 메소드
    - @Get(), @Post(), @Put(), @Delete()과 같이 사용가능
-
+- 파라메터 파싱
+   - Get
+   ```javascript
+   @Get("/:id")
+   public findOne(@Param("id") id: string) {}//Param을 이용해 추출가능
+   ```
+   - Post
+   ```javascript
+   @Post()
+   public findOne(@BodyParam("userid") userid: number) {}//BodyParam을 이용해 추출가능
+   ```
 ### 폴더구조
 - models
     - 데이터베이스 테이블을 정의하는곳
