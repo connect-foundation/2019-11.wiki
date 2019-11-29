@@ -1,6 +1,7 @@
 - [홈](https://github.com/connect-foundation/2019-11/wiki)
 - 팀 규칙
    - [개발 규칙](https://github.com/connect-foundation/2019-11/wiki/%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+   - [Git 규칙](https://github.com/connect-foundation/2019-11/wiki/ruleGit)
    - [스크럼](https://github.com/connect-foundation/2019-11/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
       - [HackMD](https://hackmd.io/HRqXVEW7TMyL6haMHQAkoQ?both)
 - 개발 프로세스
