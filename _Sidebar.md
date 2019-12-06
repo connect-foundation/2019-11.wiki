@@ -23,6 +23,7 @@
    - [Week2](https://github.com/connect-foundation/2019-11/wiki/회고2주차)
    - [Week3](https://github.com/connect-foundation/2019-11/wiki/회고3주차)
    - [Week4](https://github.com/connect-foundation/2019-11/wiki/회고4주차)
+   - [Week5](https://github.com/connect-foundation/2019-11/wiki/회고5주차)
 - 기술 공유
    - Week 2
        - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
