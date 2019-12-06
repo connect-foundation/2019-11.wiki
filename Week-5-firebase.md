@@ -70,6 +70,13 @@ firebase.database.ref(...)...//이런식으로 사용한다.
 ```
 - 설정파일을 import하여 사용한다.
 ---
+## 메신저 데이터베이스 예
+![메신저 데이터베이스 예](https://user-images.githubusercontent.com/24247768/70298637-ab084280-1835-11ea-8f9a-42f18421b6bd.png)
+- messages/방번호/{text:내용,time:시간,userid:작성한사람}
+- rooms/방번호/{사용자아이디:true,사용자아이디:true,recent:{text:내용}}
+
+---
+
 ## 함수 설명
 ### 데이터베이스 경로 선택
 ```js
