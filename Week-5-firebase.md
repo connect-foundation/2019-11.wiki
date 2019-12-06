@@ -117,6 +117,9 @@ UseEffect(()=>{
 },[])
 ```
 ---
+### 무료 조건
+![무료](https://user-images.githubusercontent.com/24247768/70306187-8322da00-1849-11ea-82f3-4ad10cc770f8.png)
+
 
 - 참고
 
@@ -125,3 +128,4 @@ UseEffect(()=>{
 * https://firebase.google.com/docs/web/setup?authuser=0
 * https://firebase.google.com/docs/database/web/start?authuser=0
 * https://firebase.google.com/docs/database/web/read-and-write?authuser=0
+* https://firebase.google.com/pricing/?hl=ko
