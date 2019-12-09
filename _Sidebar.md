@@ -18,6 +18,7 @@
    - [Week3](https://github.com/connect-foundation/2019-11/wiki/week3sprinter)
    - [Week4](https://github.com/connect-foundation/2019-11/wiki/week4sprinter)
    - [Week5](https://github.com/connect-foundation/2019-11/wiki/week5sprinter)
+   - [Week6](https://github.com/connect-foundation/2019-11/wiki/week6sprinter)
 - 팀 회고
    - [HackMD](https://hackmd.io/Mn6wtbT6SmSucvMZ3BMrIw)
    - [Week2](https://github.com/connect-foundation/2019-11/wiki/회고2주차)
