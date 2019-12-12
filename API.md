@@ -1,10 +1,22 @@
 ### 템플릿
-|설명|메소드|경로|파라매터|바디|
-|---|---|---|---|---|
-|밥|GET|/api/test|:id/:pw|{"id":id;"pw":pw}|
+|설명|메소드|경로|파라매터|바디|헤더|
+|---|---|---|---|---|---|
+|밥|GET|/api/test|:id/:pw|{"id":id;"pw":pw}|{header: header}|
 
 ### 거래내역
-|설명|메소드|경로|파라매터|바디|
-|---|---|---|---|---|
-|구매내역|POST|/api/log/filter|-|{"userid":2,//유저 아이디 "dayago":365,//거래한 날짜 기준 "isSale":false,//판매내역 여부 "isBuy":true,//구매내역 여부 "page":1,//페이지 "limit":10//페이지당 출력할 내용}|
-|판매내역|POST|/api/log/filter|-|{"userid":2,//유저 아이디 "dayago":365,//거래한 날짜 기준 "isSale":true,//판매내역 여부 "isBuy":false,//구매내역 여부 "page":1,//페이지 "limit":10//페이지당 출력할 내용}|
+|설명|메소드|경로|파라매터|바디|헤더|
+|---|---|---|---|---|---|
+|구매내역|POST|/api/log/filter|-|`"userid":2`,//유저 아이디<br> `"dayago":365`,//거래한 날짜 기준<br> `"isSale":false`,//판매내역 여부<br> `"isBuy":true`,//구매내역 여부<br> `"page":1`,//페이지<br> `"limit":10`//페이지당 출력할 내용|-|
+|판매내역|POST|/api/log/filter|-|`"userid":2`,//유저 아이디<br> `"dayago":365`,//거래한 날짜 기준<br> `"isSale":true`,//판매내역 여부<br> `"isBuy":false`,//구매내역 여부<br> `"page":1`,//페이지<br> `"limit":10`//페이지당 출력할 내용|-|
+
+### 사용자 관련 API
+|설명|메소드|경로|파라매터|바디|헤더|
+|---|---|---|---|---|---|
+|접속 사용자 조회|GET|/api/users|-|-|`access-token: ""` //유저의 access token,<br> `refresh-token: ""` // 유저의 refresh token|
+|회원 등록/수정|POST|/api/users|-|`"uid":1` //유저 아이디. 등록일 경우 제외,<br> `"id":"hong"`//아이디,<br> `"password":"password"` //비밀번호,<br> `"name":"hong"` //이름,<br> `"email":"aa@aa.com"` //이메일,<br> `"signUp":true` //등록/수정 구분|-|
+|회원 정보 조회|GET|api/users|`:id` // 유저 로그인 아이디|-|-|
+
+### 로그인 API
+|설명|메소드|경로|파라매터|바디|헤더|
+|---|---|---|---|---|---|
+|로컬 로그인|POST|/api/sign/login|-|`"username":"example"`//아이디<br>`"password":"pwd"`//비밀번호|-|
