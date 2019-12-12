@@ -19,4 +19,4 @@
 ### 로그인 API
 |설명|메소드|경로|파라매터|바디|헤더|
 |---|---|---|---|---|---|
-|로컬 로그인|POST|/api/sign/login|-|`"username":"example"`//아이디<br>`"password":"pwd"`//비밀번호|-|
+|로컬 로그인|POST|/api/sign/login|-|`"username":"ex"`//아이디<br>`"password":"pwd"`//비밀번호|-|
