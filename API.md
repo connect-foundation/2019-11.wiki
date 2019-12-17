@@ -39,3 +39,5 @@
 |카테고리별 조회|GET|/api/items/category|`:code`//카테고리코드|-|-|
 |인기물품 5개 조회|GET|/api/items/hot|-|-|-|
 |마감임박물품 5개 조회|GET|/api/items/deadline|-|-|-|
+|연관상품 5개 조회|GET|/api/items/related|`:code/:id`//카테고리코드 / 현재보고있는 물품 번호|-|-|
+
