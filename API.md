@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 |구매내역|POST|/api/log/filter|-|`"userid":2`,//유저 아이디<br> `"dayago":365`,//거래한 날짜 기준<br> `"isSale":false`,//판매내역 여부<br> `"isBuy":true`,//구매내역 여부<br> `"page":1`,//페이지<br> `"limit":10`//페이지당 출력할 내용|-|
 |판매내역|POST|/api/log/filter|-|`"userid":2`,//유저 아이디<br> `"dayago":365`,//거래한 날짜 기준<br> `"isSale":true`,//판매내역 여부<br> `"isBuy":false`,//구매내역 여부<br> `"page":1`,//페이지<br> `"limit":10`//페이지당 출력할 내용|-|
+|모든내역|POST|/api/log/filter|-|`"userid":2`,//유저 아이디<br> `"dayago":365`,//거래한 날짜 기준<br> `"isSale":true`,//판매내역 여부<br> `"isBuy":true`,//구매내역 여부<br> `"page":1`,//페이지<br> `"limit":10`//페이지당 출력할 내용|-|
 
 ### 사용자 관련 API
 |설명|메소드|경로|파라매터|바디|헤더|
