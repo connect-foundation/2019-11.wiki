@@ -9,7 +9,7 @@
       - 유저번호:true
       - 유저번호:true
       - recent
-         - text - 메시지   
+         - text
 - messages
    - 방번호
       - 메시지 id
